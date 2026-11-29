@@ -181,7 +181,7 @@ main { padding: 0 0 64px; }
 .catalog-disclosure p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.5; }
 .catalog-disclosure button { flex: 0 0 auto; min-height: 34px; padding: 5px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--ink); font-size: 12px; font-weight: 600; }
 .catalog-disclosure button:hover { border-color: var(--red); color: var(--red); }
-.desktop-table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
+.desktop-table-wrap { position: relative; overflow-x: auto; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); }
 .product-table { width: 100%; min-width: 960px; border-collapse: collapse; }
 .product-table th, .product-table td { padding: 14px 12px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: middle; font-size: 13px; }
 .product-table th { background: var(--surface-secondary); color: var(--muted); font-size: 12px; font-weight: 600; white-space: nowrap; }

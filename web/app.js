@@ -26,6 +26,7 @@ let loadSequence = 0;
 const state = {
   channel: channelFromUrl(),
   snapshot: null,
+  snapshotFailed: false,
   history: null,
   products: [],
   filtered: [],
@@ -163,7 +164,10 @@ function statusForSnapshot(snapshot) {
 async function getJson(url) {
   const response = await fetch(url, { cache: "no-store" });
   if (!response.ok) throw new Error(`${url} 返回 ${response.status}`);
-  return response.json();
+  return {
+    data: await response.json(),
+    fromCache: response.headers.get("X-Uniqlo-Data-Source") === "cache",
+  };
 }
 
 async function getText(url) {
@@ -175,20 +179,38 @@ async function getText(url) {
 async function loadData({ announce = false } = {}) {
   const request = ++loadSequence;
   const channel = channels[state.channel];
-  const hadProducts = state.products.length > 0;
+  const hadSnapshot = state.snapshot !== null;
+  const statusPanel = elements.statusTitle.closest(".status-panel");
   elements.statusNotice.className = "notice hidden";
   elements.statusNotice.textContent = "";
+  if (announce) {
+    elements.toast.classList.remove("is-visible");
+    elements.toast.replaceChildren();
+  }
   elements.refresh.disabled = true;
   elements.refresh.textContent = "读取中…";
-  let snapshot;
+  if (!hadSnapshot) {
+    state.snapshotFailed = false;
+    elements.statusTitle.textContent = `正在读取${channel.name}优惠…`;
+    elements.updatedAt.textContent = "正在连接已发布数据";
+    statusPanel.classList.add("is-stale");
+    applyFilters();
+  }
+  let snapshot, fromCache;
   try {
-    snapshot = await getJson(`${channel.data}/latest.json`);
+    ({ data: snapshot, fromCache } = await getJson(`${channel.data}/latest.json`));
     if (!channel.scopes.includes(snapshot.scope) || !Array.isArray(snapshot.products)) throw new Error("频道快照不符");
   } catch {
     if (request !== loadSequence) return;
-    elements.statusTitle.textContent = hadProducts ? "刷新失败，继续显示原数据" : "暂时无法读取商品数据";
-    elements.updatedAt.textContent = hadProducts ? elements.updatedAt.textContent : "请检查网络后重试";
-    showNotice(hadProducts ? "未能取得新数据，当前清单仍是刷新前的版本。" : "商品快照加载失败，请检查网络后重试。", "error");
+    elements.statusTitle.textContent = hadSnapshot ? "刷新失败，继续显示原数据" : "暂时无法读取商品数据";
+    statusPanel.classList.add("is-stale");
+    if (!hadSnapshot) {
+      state.snapshotFailed = true;
+      elements.updatedAt.textContent = "请检查网络后重试";
+      renderHighlights();
+      renderProducts();
+    }
+    showNotice(hadSnapshot ? "未能取得新数据，当前清单仍是刷新前的版本。" : "商品快照加载失败，请检查网络后重试。", "error");
     elements.refresh.disabled = false;
     elements.refresh.textContent = "重新读取";
     return;
@@ -200,26 +222,34 @@ async function loadData({ announce = false } = {}) {
     .filter((product) => Number(product.discount_percent) >= DISPLAY_DISCOUNT_MIN);
   syncFavoriteProducts();
 
+  const offline = navigator.onLine === false;
+  const usingCache = fromCache || offline;
   const status = statusForSnapshot(state.snapshot);
-  elements.statusTitle.textContent = status.title;
+  if (usingCache) {
+    elements.statusTitle.textContent = offline
+      ? "离线，正在显示上次缓存"
+      : "网络请求失败，正在显示上次缓存";
+  } else {
+    elements.statusTitle.textContent = status.title;
+  }
   elements.updatedAt.textContent = `${formatTime(state.snapshot.generated_at)}（北京时间）`;
-  elements.statusTitle.closest(".status-panel").classList.toggle("is-stale", status.stale);
-  renderDealChanges(snapshot, status.stale);
+  statusPanel.classList.toggle("is-stale", status.stale || usingCache);
+  renderDealChanges(snapshot, status.stale || usingCache);
   renderSummary();
   applyFilters();
   elements.refresh.disabled = false;
   elements.refresh.textContent = "刷新";
   const linked = new URLSearchParams(location.search).get("product");
   if (linked) showProduct(linked, { updateUrl: false });
-  if (announce) showToast("已重新读取最新发布数据");
+  if (announce && !usingCache) showToast("已重新读取发布数据");
 
   const [historyResult, changesResult] = await Promise.allSettled([
     getJson(`${channel.data}/price_history.json`),
     getText(channel.report),
   ]);
   if (request !== loadSequence) return;
-  state.history = historyResult.status === "fulfilled" && channel.scopes.includes(historyResult.value?.scope)
-    ? historyResult.value : null;
+  const history = historyResult.status === "fulfilled" ? historyResult.value.data : null;
+  state.history = channel.scopes.includes(history?.scope) ? history : null;
   state.changes = changesResult.status === "fulfilled"
     ? parseChangeSummary(changesResult.value)
     : state.changes;
@@ -278,10 +308,6 @@ function switchChannel(next, fromHistory = false) {
   renderChannel();
   document.getElementById("deal-changes").classList.add("hidden");
   renderSummary();
-  applyFilters();
-  elements.favoriteMissing.classList.add("hidden");
-  elements.statusTitle.textContent = "正在读取" + channels[next].name + "优惠…";
-  elements.updatedAt.textContent = "正在连接已发布数据";
   loadData();
 }
 
@@ -467,8 +493,8 @@ function applyFilters({ resetPage = true } = {}) {
 
 function renderSummary() {
   const maximum = state.products.reduce((value, product) => Math.max(value, Number(product.discount_percent) || 0), 0);
-  elements.summaryProducts.textContent = String(state.products.length);
-  elements.summaryDiscount.textContent = Number.isFinite(maximum) ? `${maximum}%` : "—";
+  elements.summaryProducts.textContent = state.snapshot ? String(state.products.length) : "—";
+  elements.summaryDiscount.textContent = state.snapshot && Number.isFinite(maximum) ? `${maximum}%` : "—";
   elements.summaryAdded.textContent = state.changes.added ?? "—";
   elements.summaryDrops.textContent = state.changes.drops ?? "—";
   elements.favoriteCount.textContent = String(state.favorites.size);
@@ -502,6 +528,10 @@ function catalogEntries() {
   return state.filtered
     .map((product, index) => ({ product, index }))
     .filter(({ product }) => !hiddenCodes.has(String(product.item_code)));
+}
+
+function snapshotPendingText() {
+  return state.snapshotFailed ? "暂时无法读取商品清单" : "正在读取商品清单…";
 }
 
 function renderHighlights() {
@@ -540,7 +570,11 @@ function renderHighlights() {
       </article>`;
   }).join("");
   elements.highlightGrid.classList.toggle("is-empty", items.length === 0);
-  if (!items.length) elements.highlightGrid.innerHTML = "<p>当前筛选条件下没有商品。</p>";
+  if (!items.length) {
+    const message = document.createElement("p");
+    message.textContent = state.snapshot ? "当前筛选条件下没有商品。" : snapshotPendingText();
+    elements.highlightGrid.append(message);
+  }
 
   const canExpand = compactHighlights.matches && allItems.length > MOBILE_HIGHLIGHT_COUNT;
   elements.highlightToggle.classList.toggle("hidden", !canExpand);
@@ -562,7 +596,7 @@ function renderProducts() {
   elements.resultCount.textContent = state.favoritesOnly
     ? `共收藏 ${state.favorites.size} 款，${channels[state.channel].name}符合条件 ${state.filtered.length} 款`
     : `${channels[state.channel].name}找到 ${state.filtered.length} 款，页面已展示 ${uniqueVisibleCount} 款`;
-  elements.filterApply.textContent = `查看 ${state.filtered.length} 款结果`;
+  elements.filterApply.textContent = state.snapshot ? `查看 ${state.filtered.length} 款结果` : "查看结果";
   elements.catalogSummary.textContent = entries.length
     ? hiddenCount
       ? `清单已显示 ${visible.length}/${entries.length} 款；上方已展示${hiddenCount}款`
@@ -570,7 +604,11 @@ function renderProducts() {
     : "当前条件下没有商品";
   elements.tableBody.innerHTML = visible.map(({ product, index }) => tableRow(product, index)).join("");
   elements.mobileList.innerHTML = visible.map(({ product, index }) => mobileCard(product, index)).join("");
-  elements.empty.classList.toggle("hidden", state.filtered.length !== 0);
+  if (!state.snapshot) {
+    elements.resultCount.textContent = snapshotPendingText();
+    elements.catalogSummary.textContent = snapshotPendingText();
+  }
+  elements.empty.classList.toggle("hidden", !state.snapshot || state.filtered.length !== 0);
   elements.loadMore.classList.toggle("hidden", visible.length >= entries.length);
   if (visible.length < entries.length) {
     elements.loadMore.textContent = `继续加载（清单已显示 ${visible.length}/${entries.length} 款）`;
@@ -599,7 +637,7 @@ function renderUnavailableFavorites() {
   const currentCodes = new Set(state.products.map((product) => String(product.item_code)));
   const unavailable = [...state.favorites].filter((code) => !currentCodes.has(code)
     && (state.favoriteProducts.get(code)?.channels || ["men"]).includes(state.channel));
-  const show = state.favoritesOnly && unavailable.length > 0;
+  const show = state.snapshot !== null && state.favoritesOnly && unavailable.length > 0;
   elements.favoriteMissing.classList.toggle("hidden", !show);
   if (!show) {
     elements.favoriteMissingList.innerHTML = "";
@@ -715,6 +753,7 @@ function dismissFilterPanel({ applied = false, moveFocus = true } = {}) {
 }
 
 function updateFilterPreview() {
+  if (!state.snapshot) return;
   const preview = filterProducts(state.products, {
     query: elements.search.value,
     ...filterControls(),

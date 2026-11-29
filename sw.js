@@ -1,4 +1,4 @@
-const CACHE_VERSION = "uniqlo-sale-shell-v12";
+const CACHE_VERSION = "uniqlo-sale-shell-v13";
 const DATA_CACHE = "uniqlo-sale-data-v1";
 const APP_SHELL = [
   "./",
@@ -49,15 +49,29 @@ self.addEventListener("fetch", (event) => {
 
 async function networkFirst(request, cacheName = CACHE_VERSION) {
   const cache = await caches.open(cacheName);
+  let response;
   try {
-    const response = await fetch(request);
-    if (response.ok) await cache.put(request, response.clone());
-    return response;
+    response = await fetch(request);
   } catch (error) {
     const cached = await cache.match(request);
-    if (cached) return cached;
-    throw error;
+    if (!cached) throw error;
+    if (cacheName !== DATA_CACHE) return cached;
+    const headers = new Headers(cached.headers);
+    headers.set("X-Uniqlo-Data-Source", "cache");
+    return new Response(cached.body, {
+      status: cached.status,
+      statusText: cached.statusText,
+      headers,
+    });
   }
+  if (response.ok) {
+    try {
+      await cache.put(request, response.clone());
+    } catch {
+      // A failed cache write must not replace a successful network response.
+    }
+  }
+  return response;
 }
 
 async function cacheFirst(request) {
