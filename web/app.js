@@ -22,6 +22,7 @@ const channels = {
 };
 const channelFromUrl = () => new URLSearchParams(location.search).get("channel") === "women" ? "women" : "men";
 let loadSequence = 0;
+let productDialogReturn = null;
 
 const state = {
   channel: channelFromUrl(),
@@ -297,9 +298,9 @@ function switchChannel(next, fromHistory = false) {
     else url.searchParams.delete("channel");
     history.pushState(null, "", url);
   }
-  closeProductDialog({ fromHistory: true });
   if (elements.filterPanel.classList.contains("is-expanded")) setFilterPanelExpanded(false, { moveFocus: false });
   state.channel = next;
+  closeProductDialog({ fromHistory: true });
   state.snapshot = state.history = null;
   state.changes = { added: null, drops: null, increases: null, missing: null };
   state.products = [];
@@ -891,11 +892,17 @@ function shareProduct(code) {
   });
 }
 
-function showProduct(code, { updateUrl = true, offerCode = "" } = {}) {
+function openProductDialog(opener) {
+  if (elements.dialog.open) return;
+  productDialogReturn = { opener, channel: state.channel };
+  elements.dialog.showModal();
+}
+
+function showProduct(code, { updateUrl = true, offerCode = "", opener = null } = {}) {
   const requestedOffer = offerCode || (!updateUrl && new URLSearchParams(location.search).get("offer"));
   const product = productForDetail(code, requestedOffer);
   if (!product) {
-    showMissingProduct(code, { updateUrl });
+    showMissingProduct(code, { updateUrl, opener });
     return;
   }
   const history = historyForProduct(product, state.history);
@@ -947,12 +954,15 @@ function showProduct(code, { updateUrl = true, offerCode = "" } = {}) {
     </details>
     <p class="detail-footnote">${escapeHtml(product.sale_types.join("、"))} · ${escapeHtml(product.genders.join("、"))}。价格、库存、颜色和尺码以官网为准；本站为非官方项目。</p>`;
   const detailImage = elements.dialogContent.querySelector("[data-detail-image]");
-  if (detailImage) bindImageFallback(detailImage, () => { detailImage.hidden = true; });
-  if (!elements.dialog.open) elements.dialog.showModal();
+  if (detailImage) bindImageFallback(detailImage, () => {
+    detailImage.hidden = true;
+    detailImage.parentElement.classList.add("is-image-missing");
+  });
+  openProductDialog(opener);
   if (updateUrl) updateProductParam(code, { push: true, offerCode: product.product_code });
 }
 
-function showMissingProduct(code, { updateUrl = true } = {}) {
+function showMissingProduct(code, { updateUrl, opener }) {
   elements.dialogTitle.textContent = "当前数据中未找到该商品";
   elements.dialogContent.innerHTML = `
     <div class="missing-product">
@@ -960,7 +970,7 @@ function showMissingProduct(code, { updateUrl = true } = {}) {
       <button class="copy-code" type="button" data-copy="${escapeHtml(code)}">复制商品编号 ${escapeHtml(code)}</button>
       <button class="secondary-button" type="button" data-close-dialog>返回优惠清单</button>
     </div>`;
-  if (!elements.dialog.open) elements.dialog.showModal();
+  openProductDialog(opener);
   if (updateUrl) updateProductParam(code, { push: true });
 }
 
@@ -1087,7 +1097,7 @@ function handleAction(event) {
     return;
   }
   const open = event.target.closest("[data-open]");
-  if (open) showProduct(open.dataset.open, { offerCode: open.dataset.offer });
+  if (open) showProduct(open.dataset.open, { offerCode: open.dataset.offer, opener: open });
   if (event.target.closest("[data-clear-filters]")) clearFilters();
 }
 
@@ -1202,13 +1212,39 @@ elements.dialog.addEventListener("cancel", (event) => {
 });
 
 function closeProductDialog({ fromHistory = false } = {}) {
-  if (elements.dialog.open) elements.dialog.close();
-  if (fromHistory) return;
-  if (history.state?.uniqloProduct && new URLSearchParams(location.search).has("product")) {
-    history.back();
-  } else {
+  const wasOpen = elements.dialog.open;
+  if (wasOpen) elements.dialog.close();
+  if (!fromHistory && wasOpen) {
+    if (history.state?.uniqloProduct && new URLSearchParams(location.search).has("product")) {
+      // Wait for popstate to finish rebuilding the list before moving focus.
+      history.back();
+      return;
+    }
     updateProductParam();
   }
+  if (fromHistory || wasOpen) restoreProductDialogFocus();
+}
+
+function restoreProductDialogFocus() {
+  if (!productDialogReturn) return;
+  const { opener, channel } = productDialogReturn;
+  productDialogReturn = null;
+  if (opener && channel === state.channel) {
+    if (opener.getClientRects().length) {
+      opener.focus();
+      return;
+    }
+    const replacements = [...document.querySelectorAll("[data-open]")].filter((button) =>
+      button.dataset.open === opener.dataset.open && button.getClientRects().length);
+    const matchingOpener = replacements.find((button) =>
+      button.className === opener.className && button.dataset.offer === opener.dataset.offer);
+    const replacement = matchingOpener ?? replacements[0];
+    if (replacement) {
+      replacement.focus();
+      return;
+    }
+  }
+  elements.search.focus();
 }
 
 window.addEventListener("popstate", () => {
@@ -1229,8 +1265,8 @@ window.addEventListener("popstate", () => {
     return;
   }
   readUrlState();
-  if (state.products.length) applyFilters();
   const code = new URLSearchParams(location.search).get("product");
+  if (state.products.length) applyFilters({ resetPage: !productDialogReturn && !code });
   if (code && state.snapshot) showProduct(code, { updateUrl: false });
   else closeProductDialog({ fromHistory: true });
 });
