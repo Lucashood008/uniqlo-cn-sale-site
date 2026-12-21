@@ -1,6 +1,6 @@
 # 优衣库中国大陆女装当前打折商品
 
-更新时间：2026-12-20 12:54（北京时间）  
+更新时间：2026-12-21 13:32（北京时间）  
 筛选范围：女装（含男女同款）  
 网页仅展示优惠幅度不低于 **40%** 的商品。
 
@@ -10,20 +10,20 @@
 
 | 展示款数 | 展示记录 | 限时特优（展示） | 超值精选（展示） | 最大优惠 |
 |---:|---:|---:|---:|---:|
-| 285款 | 298条 | 0款 | 285款 | 70.4% |
+| 294款 | 308条 | 0款 | 294款 | 70.4% |
 
-完整采集共 **623** 条记录、**580** 个商品编号；完整记录可下载 [latest.csv](latest.csv)。同一商品编号可能对应不同商品页面，展示时归为一款并保留各页面入口。
+完整采集共 **618** 条记录、**581** 个商品编号；完整记录可下载 [latest.csv](latest.csv)。同一商品编号可能对应不同商品页面，展示时归为一款并保留各页面入口。
 
 ## 今日变化
 
-对比 2026-12-19T13:04:48+08:00 至 2026-12-20T12:54:40+08:00 两次成功采集。在优惠至少 40% 的商品中，进一步降价 0 款，首次发现 0 款，重新出现 4 款。
+对比 2026-12-20T12:54:40+08:00 至 2026-12-21T13:32:17+08:00 两次成功采集。在优惠至少 40% 的商品中，进一步降价 0 款，首次发现 0 款，重新出现 14 款。
 
 全量官网入口相对上次成功采集：
 
-- 新增优惠：6 条（含重新检出的入口）
+- 新增优惠：17 条（含重新检出的入口）
 - 降价：0 条
 - 涨价：0 条
-- 本次未检出：15 条
+- 本次未检出：22 条
 
 [查看变化明细](../reports/women/changes.md)。“本次未检出”只表示本次优惠列表未返回，不直接认定商品永久退出活动。
 
@@ -43,7 +43,7 @@
 以下折扣区间默认只展开60%及以上，其余可按需展开；合计覆盖全部达到40%展示门槛的商品款。
 
 <details open>
-<summary><strong>60%及以上（80款）</strong></summary>
+<summary><strong>60%及以上（83款）</strong></summary>
 
 | 商品编号 | 商品名称 | 优惠幅度 | 原价 | 现价 | 类别 | 性别 |
 |---|---|---:|---:|---:|---|---|
@@ -60,10 +60,10 @@
 | 475551 | [宽松直筒牛仔裤/水洗产品](https://www.uniqlo.cn/product-detail.html?productCode=u0000000066993) | 66.9% | ¥299 | ¥99 | 超值精选 | 男装 |
 | 479000 | [宽松廓形牛仔裤/弯刀镰刀裤子高腰水洗产品](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074997) | 66.9% | ¥299 | ¥99 | 超值精选 | 女装 |
 | 479323 | [宽松直筒牛仔裤水洗产品休闲长裤加长款84cm](https://www.uniqlo.cn/product-detail.html?productCode=u0000000066232) | 66.9% | ¥299 | ¥99 | 超值精选 | 男装 |
-| 480739 | [宽松廓形牛仔裤/弯刀镰刀裤子加长款](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075001) | 66.9% | ¥299 | ¥99 | 超值精选 | 女装 |
 | 482279 | [直筒牛仔裤/中腰水洗产品休闲裤子](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075020) | 66.9% | ¥299 | ¥99 | 超值精选 | 女装 |
 | 482864 | [宽松直筒牛仔裤/水洗产品](https://www.uniqlo.cn/product-detail.html?productCode=u0000000067373) | 66.9% | ¥299 | ¥99 | 超值精选 | 男装 |
 | 484808 | [宽松廓形牛仔裤/弯刀镰刀裤偏短款](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075019) | 66.9% | ¥299 | ¥99 | 超值精选 | 女装 |
+| 487279 | [棉混纺泡泡袖连衣裙/短袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073437) | 66.9% | ¥299 | ¥99 | 超值精选 | 女装 |
 | 487978 | [修身直筒牛仔裤/水洗产品](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073387) | 66.9% | ¥299 | ¥99 | 超值精选 | 女装 |
 | 488462 | [宽松直筒牛仔裤/水洗产品](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075825) | 66.9% | ¥299 | ¥99 | 超值精选 | 女装 |
 | 489217 | [休闲印花连衣裙/短袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073217) | 66.9% | ¥299 | ¥99 | 超值精选 | 女装 |
@@ -72,6 +72,7 @@
 | 480737 | [HEATTECH连裤袜/保暖衣打底裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000069134) | 60.6% | ¥99 | ¥39 | 超值精选 | 女装 |
 | 486828 | [UT K-POP Group BM印花T恤/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000068861) | 60.6% | ¥99 | ¥39 | 超值精选 | 女装 |
 | 489252 | [UT Disney x F1®印花T恤/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073537) | 60.6% | ¥99 | ¥39 | 超值精选 | 女装 |
+| 482243 | [全棉舒适九分裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076536)<br><sub>近30日观测新低 · 近90日观测新低</sub> | 60.4% | ¥149 | ¥59 | 超值精选 | 女装 |
 | 482302 | [AIRism POLO衫/短袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074797)<br><sub>同编号 2 个页面：[1](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074797) [2](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076018)</sub> | 60.4% | ¥149 | ¥59 | 超值精选 | 男装 |
 | 482305 | [DRY-EX速干POLO衫/短袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073739) | 60.4% | ¥149 | ¥59 | 超值精选 | 男装 |
 | 484849 | [牛津纺箱型衬衫/短袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000069642) | 60.4% | ¥149 | ¥59 | 超值精选 | 女装 |
@@ -83,8 +84,9 @@
 | 474479 | [AIRism高弹力运动束脚裤/弹力长裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000060134) | 60.3% | ¥199 | ¥79 | 超值精选 | 女装 |
 | 475384 | [DRY-EX速干高弹力运动长裤束脚超弹裤常规款](https://www.uniqlo.cn/product-detail.html?productCode=u0000000059633) | 60.3% | ¥199 | ¥79 | 超值精选 | 男装 |
 | 479137 | [灯芯绒舒适九分裤/休闲裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000064698) | 60.3% | ¥199 | ¥79 | 超值精选 | 男装 |
+| 479241 | [souffle yarn舒芙蕾围巾](https://www.uniqlo.cn/product-detail.html?productCode=u0000000066217) | 60.3% | ¥199 | ¥79 | 超值精选 | 女装 |
 | 482174 | [麻混纺裙裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000070081) | 60.3% | ¥199 | ¥79 | 超值精选 | 女装 |
-| 482497 | [箱型衬衫/短袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000071074) | 60.3% | ¥199 | ¥79 | 超值精选 | 男装 |
+| 482497 | [箱型衬衫/短袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000071074)<br><sub>同编号 2 个页面：[1](https://www.uniqlo.cn/product-detail.html?productCode=u0000000071074) [2](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075323)</sub> | 60.3% | ¥199 | ¥79 | 超值精选 | 男装 |
 | 482498 | [箱型格子衬衫/短袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000071080)<br><sub>同编号 2 个页面：[1](https://www.uniqlo.cn/product-detail.html?productCode=u0000000071080) [2](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075337)</sub> | 60.3% | ¥199 | ¥79 | 超值精选 | 男装 |
 | 482824 | [花式半开领衬衫/七分袖衬衣](https://www.uniqlo.cn/product-detail.html?productCode=u0000000071033) | 60.3% | ¥199 | ¥79 | 超值精选 | 女装 |
 | 483260 | [AIRism高弹力运动束脚裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000070714) | 60.3% | ¥199 | ¥79 | 超值精选 | 女装 |
@@ -125,17 +127,17 @@
 | 491363 | [3D羊毛混纺半高领针织衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076818) | 60.2% | ¥249 | ¥99 | 超值精选 | 男装 |
 | 491365 | [3D羊毛混纺两翻领针织衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076796) | 60.2% | ¥249 | ¥99 | 超值精选 | 男装 |
 | 492577 | [3D V领条纹针织衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076816) | 60.2% | ¥249 | ¥99 | 超值精选 | 男装 |
+| 478268 | [PUFFTECH空气棉服连帽外套休闲夹克](https://www.uniqlo.cn/product-detail.html?productCode=u0000000064814) | 60.1% | ¥499 | ¥199 | 超值精选 | 男装 |
 | 487830 | [仿羊羔绒短大衣](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075657) | 60.1% | ¥499 | ¥199 | 超值精选 | 女装 |
 | 488562 | [棉服短茄克](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076642) | 60.1% | ¥499 | ¥199 | 超值精选 | 女装 |
 
 </details>
 
 <details>
-<summary><strong>50%～59%（108款）</strong></summary>
+<summary><strong>50%～59%（112款）</strong></summary>
 
 | 商品编号 | 商品名称 | 优惠幅度 | 原价 | 现价 | 类别 | 性别 |
 |---|---|---:|---:|---:|---|---|
-| 481600 | [休闲连帽短外套](https://www.uniqlo.cn/product-detail.html?productCode=u0000000067552)<br><sub>同编号 2 个页面：[1](https://www.uniqlo.cn/product-detail.html?productCode=u0000000067552) [2](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073301)</sub> | 57.3% | ¥349 | ¥149 | 超值精选 | 女装 |
 | 487832 | [防风立领茄克](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073400) | 57.3% | ¥349 | ¥149 | 超值精选 | 女装 |
 | 486821 | [休闲短茄克](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076662) | 55.7% | ¥449 | ¥199 | 超值精选 | 男装 |
 | 487427 | [绒面短茄克](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076641) | 55.7% | ¥449 | ¥199 | 超值精选 | 女装 |
@@ -152,6 +154,7 @@
 | 482675 | [莫代尔混纺短裤/高腰三角内裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000068887) | 52.5% | ¥40 | ¥19 | 超值精选 | 女装 |
 | 482695 | [莫代尔混纺短裤/低腰三角内裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000068913) | 52.5% | ¥40 | ¥19 | 超值精选 | 女装 |
 | 474529 | [棉麻条纹立领衬衫/短袖衬衣开衫休闲](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075883) | 50.3% | ¥199 | ¥99 | 超值精选 | 男装 |
+| 479235 | [souffle yarn舒芙蕾圆领针织衫/长袖毛衣毛衫](https://www.uniqlo.cn/product-detail.html?productCode=u0000000070513) | 50.3% | ¥199 | ¥99 | 超值精选 | 男装 |
 | 479617 | [HEATTECH仿羊羔绒运动裤/卫裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000066813) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 479620 | [运动宽腿裤/阔腿裤宽松卫裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000065154) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 479974 | [牛津纺箱型衬衫/长袖衬衣空调衫合作款](https://www.uniqlo.cn/product-detail.html?productCode=u0000000065153) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
@@ -187,13 +190,13 @@
 | 487511 | [DRY-EX速干高弹力防紫外线连帽开衫](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073977) | 50.3% | ¥199 | ¥99 | 超值精选 | 男装 |
 | 487525 | [花式衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000077878) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 487585 | [纽扣领卫衣](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073844) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
-| 487604 | [摇粒绒半拉链连帽套头衫](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075229) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 488439 | [休闲挎包](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076664) | 50.3% | ¥199 | ¥99 | 超值精选 | 男装 |
 | 488520 | [牛津纺箱型衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074589) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 488522 | [牛津纺箱型条纹衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074590) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 488559 | [法兰绒箱型衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075335) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 488560 | [棉质灯笼袖衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000078191) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 488722 | [可机洗罗纹针织连衣裙/无袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000072896) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
+| 488790 | [优质长绒棉条纹衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074183) | 50.3% | ¥199 | ¥99 | 超值精选 | 男装 |
 | 488793 | [易打理休闲格子衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000077138) | 50.3% | ¥199 | ¥99 | 超值精选 | 男装 |
 | 489406 | [法兰绒箱型格纹衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075358) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 489407 | [法兰绒箱型格纹衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075357) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
@@ -205,6 +208,7 @@
 | 491268 | [摇粒绒束脚裤/加绒暖裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075919) | 50.3% | ¥199 | ¥99 | 超值精选 | 男装 |
 | 491297 | [全棉条纹衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074576) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 491380 | [牛津纺箱型条纹衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074980) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
+| 491585 | [弹力棉质舒适九分裤/休闲裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000077858) | 50.3% | ¥199 | ¥99 | 超值精选 | 男装 |
 | 491779 | [仿羊羔绒运动裤/加绒暖裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075227) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 493368 | [仿羊羔绒运动宽腿裤/侧拼线/加绒暖裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000078632) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
 | 493370 | [仿羊羔绒运动宽腿裤/侧拼线加长款/加绒暖裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000078627) | 50.3% | ¥199 | ¥99 | 超值精选 | 女装 |
@@ -217,11 +221,12 @@
 | 482883 | [宽腿工装裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000070532) | 50.2% | ¥299 | ¥149 | 超值精选 | 男装 |
 | 482918 | [弹力休闲长裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000067935) | 50.2% | ¥299 | ¥149 | 超值精选 | 男装 |
 | 483109 | [弹力休闲长裤/休闲裤工装裤子加长款](https://www.uniqlo.cn/product-detail.html?productCode=u0000000064983) | 50.2% | ¥299 | ¥149 | 超值精选 | 男装 |
-| 483868 | [法国麻衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075332) | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
 | 483869 | [法国麻条纹衬衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075333) | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
 | 484972 | [EZY DENIM牛仔裤/水洗产品](https://www.uniqlo.cn/product-detail.html?productCode=u0000000067924) | 50.2% | ¥299 | ¥149 | 超值精选 | 男装 |
 | 485671 | [便携式防紫外线连帽外套](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076479) | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
 | 485672 | [便携式防紫外线连帽外套格纹款](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076498) | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
+| 485751 | [麻混纺条纹V领连衣裙/短袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000071087) | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
+| 486769 | [男士女士绑带鞋](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076221)<br><sub>近30日观测新低 · 近90日观测新低</sub> | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
 | 487156 | [罗纹衬衫式针织开衫/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073848) | 50.2% | ¥299 | ¥149 | 超值精选 | 男装 |
 | 487252 | [弹力休闲长裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000078443) | 50.2% | ¥299 | ¥149 | 超值精选 | 男装 |
 | 487635 | [衬衫式连衣裙](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076660) | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
@@ -229,6 +234,7 @@
 | 488084 | [打褶长裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076647) | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
 | 488185 | [缎纹拼接连衣裙](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075821) | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
 | 488186 | [双面针织连衣裙/无袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075823) | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
+| 488202 | [灯芯绒廓形长裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075278) | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
 | 488217 | [抽褶连衣裙](https://www.uniqlo.cn/product-detail.html?productCode=u0000000072657)<br><sub>同编号 2 个页面：[1](https://www.uniqlo.cn/product-detail.html?productCode=u0000000072657) [2](https://www.uniqlo.cn/product-detail.html?productCode=u0000000072424)</sub> | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
 | 488571 | [摇粒绒短茄克](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076648) | 50.2% | ¥299 | ¥149 | 超值精选 | 女装 |
 | 488747 | [仿羊羔绒摇粒绒拉链茄克/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075208) | 50.2% | ¥299 | ¥149 | 超值精选 | 男装 |
@@ -238,6 +244,7 @@
 | 490283 | [棉麻衬衫式茄克/格子长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000072213) | 50.2% | ¥299 | ¥149 | 超值精选 | 男装 |
 | 486818 | [羊毛混纺短大衣](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075799) | 50.1% | ¥599 | ¥299 | 超值精选 | 男装 |
 | 478275 | [高级轻型羽绒便携式茄克/休闲夹克外套羽绒服防静电防泼水](https://www.uniqlo.cn/product-detail.html?productCode=u0000000062073) | 50.1% | ¥399 | ¥199 | 超值精选 | 男装 |
+| 483807 | [休闲短茄克/巴恩风外套夹克484664](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076544) | 50.1% | ¥399 | ¥199 | 超值精选 | 女装 |
 | 488200 | [灯芯绒短茄克](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075277) | 50.1% | ¥399 | ¥199 | 超值精选 | 女装 |
 | 489457 | [PUFFTECH空气棉服便携式茄克/弧形压线](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073855) | 50.1% | ¥399 | ¥199 | 超值精选 | 男装 |
 | 479509 | [素色袜/袜子](https://www.uniqlo.cn/product-detail.html?productCode=u0000000078958) | 50.0% | ¥20 | ¥10 | 超值精选 | 男装 |
@@ -247,7 +254,7 @@
 </details>
 
 <details>
-<summary><strong>40%～49%（97款）</strong></summary>
+<summary><strong>40%～49%（99款）</strong></summary>
 
 | 商品编号 | 商品名称 | 优惠幅度 | 原价 | 现价 | 类别 | 性别 |
 |---|---|---:|---:|---:|---|---|
@@ -256,11 +263,9 @@
 | 482758 | [宽松运动短裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073957) | 47.0% | ¥149 | ¥79 | 超值精选 | 男装 |
 | 483877 | [牛仔箱型衬衫/半袖水洗产品](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073296)<br><sub>同编号 2 个页面：[1](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073296) [2](https://www.uniqlo.cn/product-detail.html?productCode=u0000000069774)</sub> | 47.0% | ¥149 | ¥79 | 超值精选 | 女装 |
 | 483890 | [麻混纺衬衫/无袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074349)<br><sub>同编号 2 个页面：[1](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074349) [2](https://www.uniqlo.cn/product-detail.html?productCode=u0000000070401)</sub> | 47.0% | ¥149 | ¥79 | 超值精选 | 女装 |
-| 483904 | [麻混纺舒适长裤/加长款73cm~75cm](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076326) | 47.0% | ¥149 | ¥79 | 超值精选 | 女装 |
 | 483905 | [麻混纺舒适长裤/加长款](https://www.uniqlo.cn/product-detail.html?productCode=u0000000071976) | 47.0% | ¥149 | ¥79 | 超值精选 | 女装 |
 | 483972 | [DRY-EX速干POLO衫/短袖印花](https://www.uniqlo.cn/product-detail.html?productCode=u0000000070381) | 47.0% | ¥149 | ¥79 | 超值精选 | 男装 |
 | 484604 | [舒适长裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076340) | 47.0% | ¥149 | ¥79 | 超值精选 | 女装 |
-| 484605 | [舒适长裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000070080) | 47.0% | ¥149 | ¥79 | 超值精选 | 女装 |
 | 485565 | [快干POLO衫/短袖条纹](https://www.uniqlo.cn/product-detail.html?productCode=u0000000069645)<br><sub>同编号 2 个页面：[1](https://www.uniqlo.cn/product-detail.html?productCode=u0000000069645) [2](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074792)</sub> | 47.0% | ¥149 | ¥79 | 超值精选 | 男装 |
 | 485566 | [快干POLO衫/短袖条纹](https://www.uniqlo.cn/product-detail.html?productCode=u0000000069658)<br><sub>同编号 2 个页面：[1](https://www.uniqlo.cn/product-detail.html?productCode=u0000000069658) [2](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073741)</sub> | 47.0% | ¥149 | ¥79 | 超值精选 | 男装 |
 | 485568 | [快干POLO衫/短袖条纹](https://www.uniqlo.cn/product-detail.html?productCode=u0000000069615) | 47.0% | ¥149 | ¥79 | 超值精选 | 男装 |
@@ -268,6 +273,7 @@
 | 488219 | [法兰绒舒适九分裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074552) | 47.0% | ¥149 | ¥79 | 超值精选 | 男装 |
 | 488220 | [法兰绒舒适九分裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000074537) | 47.0% | ¥149 | ¥79 | 超值精选 | 男装 |
 | 492079 | [针织廓形长裤/快干](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075248) | 47.0% | ¥149 | ¥79 | 超值精选 | 女装 |
+| 481600 | [休闲连帽短外套](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073301) | 43.0% | ¥349 | ¥199 | 超值精选 | 女装 |
 | 484249 | [休闲拉链茄克](https://www.uniqlo.cn/product-detail.html?productCode=u0000000069556) | 43.0% | ¥349 | ¥199 | 超值精选 | 男装 |
 | 487396 | [休闲连帽外套](https://www.uniqlo.cn/product-detail.html?productCode=u0000000078188) | 43.0% | ¥349 | ¥199 | 超值精选 | 女装 |
 | 487516 | [休闲拉链短茄克](https://www.uniqlo.cn/product-detail.html?productCode=u0000000072699) | 43.0% | ¥349 | ¥199 | 超值精选 | 女装 |
@@ -276,6 +282,7 @@
 | 488828 | [休闲茄克/水洗产品](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073938) | 43.0% | ¥349 | ¥199 | 超值精选 | 男装 |
 | 488829 | [休闲茄克/水洗产品](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073937) | 43.0% | ¥349 | ¥199 | 超值精选 | 男装 |
 | 491096 | [休闲拉链茄克](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075036) | 43.0% | ¥349 | ¥199 | 超值精选 | 男装 |
+| 479212 | [羽绒茄克/柔软面料外套夹克](https://www.uniqlo.cn/product-detail.html?productCode=u0000000066153) | 42.9% | ¥699 | ¥399 | 超值精选 | 女装 |
 | 479672 | [羊绒圆领针织短开衫](https://www.uniqlo.cn/product-detail.html?productCode=u0000000070753) | 42.9% | ¥699 | ¥399 | 超值精选 | 女装 |
 | 487423 | [双面呢休闲长大衣](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075637) | 42.9% | ¥699 | ¥399 | 超值精选 | 女装 |
 | 489431 | [双面呢休闲长大衣/格纹](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075649) | 42.9% | ¥699 | ¥399 | 超值精选 | 女装 |
@@ -293,6 +300,7 @@
 | 484475 | [UT PEANUTS印花T恤/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000066513) | 40.4% | ¥99 | ¥59 | 超值精选 | 女装 |
 | 484477 | [UT PEANUTS印花T恤/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000069559) | 40.4% | ¥99 | ¥59 | 超值精选 | 女装 |
 | 484778 | [漫画UT集英社创立100周年UT短袖T恤全职猎人](https://www.uniqlo.cn/product-detail.html?productCode=u0000000070418) | 40.4% | ¥99 | ¥59 | 超值精选 | 男装 |
+| 485038 | [UT Yu Nagaba印花T恤/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076316) | 40.4% | ¥99 | ¥59 | 超值精选 | 男装 |
 | 485045 | [UT MAGIC FOR ALL印花T恤/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000067135) | 40.4% | ¥99 | ¥59 | 超值精选 | 男装 |
 | 485065 | [UT NY POP ART印花T恤/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000066693) | 40.4% | ¥99 | ¥59 | 超值精选 | 男装 |
 | 485465 | [UT Elliott Erwitt印花T恤/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000068516) | 40.4% | ¥99 | ¥59 | 超值精选 | 男装 |
@@ -307,8 +315,9 @@
 | 487741 | [棉混纺舒适短裤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000071957) | 40.4% | ¥99 | ¥59 | 超值精选 | 女装 |
 | 487991 | [UT mofusand印花T恤/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000070635) | 40.4% | ¥99 | ¥59 | 超值精选 | 女装 |
 | 488157 | [Mickey＆Friends UT/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000072942) | 40.4% | ¥99 | ¥59 | 超值精选 | 女装 |
+| 489149 | [UT Disney x F1®印花T恤/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000071502) | 40.4% | ¥99 | ¥59 | 超值精选 | 男装 |
 | 489150 | [UT Disney x F1®印花T恤/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000071522) | 40.4% | ¥99 | ¥59 | 超值精选 | 男装 |
-| 489372 | [插肩袖圆领短T恤/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075111) | 40.4% | ¥99 | ¥59 | 超值精选 | 女装 |
+| 489372 | [插肩袖圆领短T恤/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075111)<br><sub>同编号 2 个页面：[1](https://www.uniqlo.cn/product-detail.html?productCode=u0000000075111) [2](https://www.uniqlo.cn/product-detail.html?productCode=u0000000076901)</sub> | 40.4% | ¥99 | ¥59 | 超值精选 | 女装 |
 | 489394 | [Mickey＆Friends UT/长袖](https://www.uniqlo.cn/product-detail.html?productCode=u0000000072947) | 40.4% | ¥99 | ¥59 | 超值精选 | 女装 |
 | 489652 | [漫画UT 集英社创立100周年UT/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073516) | 40.4% | ¥99 | ¥59 | 超值精选 | 男装 |
 | 489654 | [漫画UT 集英社创立100周年UT/短袖T恤](https://www.uniqlo.cn/product-detail.html?productCode=u0000000073497) | 40.4% | ¥99 | ¥59 | 超值精选 | 男装 |
