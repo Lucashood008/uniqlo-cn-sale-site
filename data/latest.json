@@ -1,356 +1,82 @@
 {
-  "generated_at": "2026-12-24T13:58:36+08:00",
+  "generated_at": "2026-12-25T13:55:23+08:00",
   "deal_changes": {
     "version": 1,
-    "previous_generated_at": "2026-12-23T13:56:27+08:00",
-    "generated_at": "2026-12-24T13:58:36+08:00",
-    "drops": [
-      {
-        "item_code": "469404",
-        "product_code": "u0000000077856",
-        "name": "羊绒圆领针织衫/长袖毛衣毛衫舒适",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077856",
-        "current_price": 399.0,
-        "previous_price": 499.0
-      },
-      {
-        "item_code": "478543",
-        "product_code": "u0000000077865",
-        "name": "羊绒圆领针织衫/长袖毛衣毛衫",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077865",
-        "current_price": 399.0,
-        "previous_price": 499.0
-      },
-      {
-        "item_code": "484613",
-        "product_code": "u0000000069334",
-        "name": "单排扣大衣",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000069334",
-        "current_price": 399.0,
-        "previous_price": 499.0
-      },
-      {
-        "item_code": "486074",
-        "product_code": "u0000000078602",
-        "name": "羊绒圆领针织衫/长袖毛衣毛衫",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078602",
-        "current_price": 399.0,
-        "previous_price": 499.0
-      },
-      {
-        "item_code": "487325",
-        "product_code": "u0000000076539",
-        "name": "BLOCKTECH连帽大衣",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076539",
-        "current_price": 399.0,
-        "previous_price": 499.0
-      },
-      {
-        "item_code": "487328",
-        "product_code": "u0000000075654",
-        "name": "羊毛混纺大衣",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075654",
-        "current_price": 399.0,
-        "previous_price": 499.0
-      },
-      {
-        "item_code": "487689",
-        "product_code": "u0000000074874",
-        "name": "休闲棉服短茄克",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074874",
-        "current_price": 299.0,
-        "previous_price": 399.0
-      },
-      {
-        "item_code": "488181",
-        "product_code": "u0000000076237",
-        "name": "羊毛混纺针织茄克",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076237",
-        "current_price": 299.0,
-        "previous_price": 399.0
-      },
-      {
-        "item_code": "488788",
-        "product_code": "u0000000076222",
-        "name": "双面呢西装/格纹",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076222",
-        "current_price": 299.0,
-        "previous_price": 399.0
-      },
-      {
-        "item_code": "470247",
-        "product_code": "u0000000067074",
-        "name": "高性能修身防皱衬衫/长袖衬衣商务通勤",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000067074",
-        "current_price": 99.0,
-        "previous_price": 149.0
-      },
-      {
-        "item_code": "482854",
-        "product_code": "u0000000074625",
-        "name": "EZY DENIM牛仔裤/水洗产品",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074625",
-        "current_price": 99.0,
-        "previous_price": 149.0
-      },
-      {
-        "item_code": "482855",
-        "product_code": "u0000000068792",
-        "name": "EZY DENIM牛仔裤/水洗产品加长款",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000068792",
-        "current_price": 99.0,
-        "previous_price": 149.0
-      },
-      {
-        "item_code": "484249",
-        "product_code": "u0000000069556",
-        "name": "休闲拉链茄克",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000069556",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "484808",
-        "product_code": "u0000000078459",
-        "name": "宽松廓形牛仔裤/弯刀镰刀裤偏短款",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078459",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "484972",
-        "product_code": "u0000000067924",
-        "name": "EZY DENIM牛仔裤/水洗产品",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000067924",
-        "current_price": 99.0,
-        "previous_price": 149.0
-      },
-      {
-        "item_code": "486058",
-        "product_code": "u0000000078980",
-        "name": "精纺美利奴羊毛圆领针织衫/长袖",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078980",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "486493",
-        "product_code": "u0000000072839",
-        "name": "高性能修身防皱条纹衬衫/长袖纽扣领",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000072839",
-        "current_price": 99.0,
-        "previous_price": 149.0
-      },
-      {
-        "item_code": "486549",
-        "product_code": "u0000000073061",
-        "name": "高性能修身防皱条纹针织衬衫/长袖",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073061",
-        "current_price": 99.0,
-        "previous_price": 149.0
-      },
-      {
-        "item_code": "487516",
-        "product_code": "u0000000072699",
-        "name": "休闲拉链短茄克",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000072699",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "487851",
-        "product_code": "u0000000076216",
-        "name": "灯芯绒宽松长裤",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076216",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "487957",
-        "product_code": "u0000000078440",
-        "name": "弹力打褶宽腿裤",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078440",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "487973",
-        "product_code": "u0000000078463",
-        "name": "宽松廓形牛仔裤/弯刀镰刀裤子高腰水洗产品",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078463",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "488700",
-        "product_code": "u0000000078458",
-        "name": "宽松廓形牛仔裤/弯刀镰刀裤子加长款",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078458",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "488774",
-        "product_code": "u0000000076639",
-        "name": "防风摇粒绒茄克/长袖",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076639",
-        "current_price": 199.0,
-        "previous_price": 249.0
-      },
-      {
-        "item_code": "488785",
-        "product_code": "u0000000073897",
-        "name": "休闲拉链短茄克/格纹",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073897",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "489415",
-        "product_code": "u0000000073373",
-        "name": "弹力打褶宽腿裤",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073373",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "489492",
-        "product_code": "u0000000076220",
-        "name": "衬衫式棉服",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076220",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "491096",
-        "product_code": "u0000000075036",
-        "name": "休闲拉链茄克",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075036",
-        "current_price": 149.0,
-        "previous_price": 199.0
-      },
-      {
-        "item_code": "487209",
-        "product_code": "u0000000078460",
-        "name": "修身无褶长裤",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078460",
-        "current_price": 79.0,
-        "previous_price": 99.0
-      },
-      {
-        "item_code": "488854",
-        "product_code": "u0000000073357",
-        "name": "休闲长裤/加长款",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073357",
-        "current_price": 79.0,
-        "previous_price": 99.0
-      },
-      {
-        "item_code": "479554",
-        "product_code": "u0000000065552",
-        "name": "HEATTECH短袜/袜子",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000065552",
-        "current_price": 19.0,
-        "previous_price": 29.0
-      },
-      {
-        "item_code": "486939",
-        "product_code": "u0000000076644",
-        "name": "HEATTECH袜子",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076644",
-        "current_price": 19.0,
-        "previous_price": 29.0
-      },
-      {
-        "item_code": "486940",
-        "product_code": "u0000000076656",
-        "name": "HEATTECH袜子",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076656",
-        "current_price": 19.0,
-        "previous_price": 29.0
-      },
-      {
-        "item_code": "486941",
-        "product_code": "u0000000076665",
-        "name": "HEATTECH袜子",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076665",
-        "current_price": 19.0,
-        "previous_price": 29.0
-      },
-      {
-        "item_code": "486942",
-        "product_code": "u0000000076666",
-        "name": "HEATTECH袜子",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076666",
-        "current_price": 19.0,
-        "previous_price": 29.0
-      },
-      {
-        "item_code": "488148",
-        "product_code": "u0000000074909",
-        "name": "HEATTECH袜子",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074909",
-        "current_price": 19.0,
-        "previous_price": 29.0
-      },
-      {
-        "item_code": "488149",
-        "product_code": "u0000000075918",
-        "name": "HEATTECH袜子",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075918",
-        "current_price": 19.0,
-        "previous_price": 29.0
-      }
-    ],
-    "first_seen": [
-      {
-        "item_code": "484845",
-        "product_code": "u0000000067403",
-        "name": "快干V领T恤/短袖",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000067403",
-        "current_price": 19.0,
-        "previous_price": null
-      }
-    ],
+    "previous_generated_at": "2026-12-24T13:58:36+08:00",
+    "generated_at": "2026-12-25T13:55:23+08:00",
+    "drops": [],
+    "first_seen": [],
     "returned": [
       {
-        "item_code": "487919",
-        "product_code": "u0000000071736",
-        "name": "UT蓝色禁区印花T恤/短袖T恤",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000071736",
+        "item_code": "477157",
+        "product_code": "u0000000078962",
+        "name": "素色袜/袜子",
+        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078962",
+        "current_price": 10.0,
+        "previous_price": null
+      },
+      {
+        "item_code": "481641",
+        "product_code": "u0000000069843",
+        "name": "时尚太阳镜/金属双桥",
+        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000069843",
         "current_price": 39.0,
         "previous_price": null
       },
       {
-        "item_code": "488131",
-        "product_code": "u0000000071501",
-        "name": "UT Disney x F1®印花T恤/短袖T恤",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000071501",
-        "current_price": 39.0,
-        "previous_price": null
-      },
-      {
-        "item_code": "485742",
-        "product_code": "u0000000070674",
-        "name": "UT TOYOTA印花T恤/短袖T恤",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000070674",
+        "item_code": "482304",
+        "product_code": "u0000000073737",
+        "name": "快干POLO衫/短袖",
+        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073737",
         "current_price": 59.0,
         "previous_price": null
       },
       {
-        "item_code": "489072",
-        "product_code": "u0000000072764",
-        "name": "UT PEANUTS印花T恤/短袖T恤",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000072764",
+        "item_code": "484779",
+        "product_code": "u0000000070421",
+        "name": "漫画UT集英社创立100周年UT短袖T恤全职猎人",
+        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000070421",
         "current_price": 59.0,
         "previous_price": null
       },
       {
-        "item_code": "491000",
-        "product_code": "u0000000073513",
-        "name": "UT Jason Polan卫衣/长袖",
-        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073513",
-        "current_price": 99.0,
+        "item_code": "485454",
+        "product_code": "u0000000069629",
+        "name": "宽松撞色T恤/短袖",
+        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000069629",
+        "current_price": 59.0,
+        "previous_price": null
+      },
+      {
+        "item_code": "479000",
+        "product_code": "u0000000074997",
+        "name": "宽松廓形牛仔裤/弯刀镰刀裤子高腰水洗产品",
+        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074997",
+        "current_price": 79.0,
+        "previous_price": null
+      },
+      {
+        "item_code": "486822",
+        "product_code": "u0000000074501",
+        "name": "法兰绒舒适九分裤",
+        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074501",
+        "current_price": 79.0,
+        "previous_price": null
+      },
+      {
+        "item_code": "483819",
+        "product_code": "u0000000067693",
+        "name": "休闲全棉茄克/外套夹克",
+        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000067693",
+        "current_price": 149.0,
+        "previous_price": null
+      },
+      {
+        "item_code": "479376",
+        "product_code": "u0000000066473",
+        "name": "保暖休闲长裤/休闲裤裤子加长款",
+        "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000066473",
+        "current_price": 199.0,
         "previous_price": null
       }
     ]
@@ -359,18 +85,45 @@
   "scope_label": "男装（含男女同款）",
   "channel": "men",
   "counts": {
-    "限时特优": 60,
-    "超值精选": 375
+    "限时特优": 65,
+    "超值精选": 374
   },
-  "total": 435,
-  "unique_items": 414,
-  "display_records": 233,
-  "display_items": 225,
+  "total": 439,
+  "unique_items": 418,
+  "display_records": 235,
+  "display_items": 228,
   "display_counts": {
     "限时特优": 0,
-    "超值精选": 225
+    "超值精选": 228
   },
   "products": [
+    {
+      "product_code": "u0000000074997",
+      "item_code": "479000",
+      "name": "宽松廓形牛仔裤/弯刀镰刀裤子高腰水洗产品",
+      "gender": "女装",
+      "sex": "女装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年秋季",
+      "sale_type_keys": [
+        "concessional_rate"
+      ],
+      "sale_types": [
+        "超值精选"
+      ],
+      "original_price": 299.0,
+      "current_min_price": 79.0,
+      "current_max_price": 79.0,
+      "discount_percent": 73.6,
+      "sale_begin": "",
+      "sale_end": "",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074997",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074997/main/first/561/1.jpg"
+    },
     {
       "product_code": "u0000000073216",
       "item_code": "487899",
@@ -396,33 +149,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073216",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000073216/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000070233",
-      "item_code": "482225",
-      "name": "快干弹力轻型茄克/格纹",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年夏季",
-      "sale_type_keys": [
-        "concessional_rate"
-      ],
-      "sale_types": [
-        "超值精选"
-      ],
-      "original_price": 499.0,
-      "current_min_price": 149.0,
-      "current_max_price": 149.0,
-      "discount_percent": 70.1,
-      "sale_begin": "2026-05-29 08:00",
-      "sale_end": "2026-06-04 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000070233",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000070233/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000076220",
@@ -797,9 +523,9 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000067924/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000071736",
-      "item_code": "487919",
-      "name": "UT蓝色禁区印花T恤/短袖T恤",
+      "product_code": "u0000000069843",
+      "item_code": "481641",
+      "name": "时尚太阳镜/金属双桥",
       "gender": "男装",
       "sex": "男装/男女同款",
       "channels": [
@@ -817,11 +543,11 @@
       "current_min_price": 39.0,
       "current_max_price": 39.0,
       "discount_percent": 60.6,
-      "sale_begin": "2026-07-03 08:00",
-      "sale_end": "2026-07-09 23:59",
+      "sale_begin": "2026-07-17 08:00",
+      "sale_end": "2026-07-23 23:59",
       "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000071736",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000071736/main/first/561/1.jpg"
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000069843",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000069843/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000071501",
@@ -876,6 +602,33 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074797",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074797/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000073737",
+      "item_code": "482304",
+      "name": "快干POLO衫/短袖",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年夏季",
+      "sale_type_keys": [
+        "concessional_rate"
+      ],
+      "sale_types": [
+        "超值精选"
+      ],
+      "original_price": 149.0,
+      "current_min_price": 59.0,
+      "current_max_price": 59.0,
+      "discount_percent": 60.4,
+      "sale_begin": "",
+      "sale_end": "",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073737",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000073737/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000073739",
@@ -1813,6 +1566,33 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074836/main/first/561/1.jpg"
     },
     {
+      "product_code": "u0000000067693",
+      "item_code": "483819",
+      "name": "休闲全棉茄克/外套夹克",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年春季",
+      "sale_type_keys": [
+        "concessional_rate"
+      ],
+      "sale_types": [
+        "超值精选"
+      ],
+      "original_price": 349.0,
+      "current_min_price": 149.0,
+      "current_max_price": 149.0,
+      "discount_percent": 57.3,
+      "sale_begin": "2026-02-06 00:00",
+      "sale_end": "2026-02-15 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000067693",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000067693/main/first/561/1.jpg"
+    },
+    {
       "product_code": "u0000000069556",
       "item_code": "484249",
       "name": "休闲拉链茄克",
@@ -2027,6 +1807,60 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000069778",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000069778/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000073958",
+      "item_code": "485454",
+      "name": "宽松撞色T恤/短袖",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年夏季",
+      "sale_type_keys": [
+        "concessional_rate"
+      ],
+      "sale_types": [
+        "超值精选"
+      ],
+      "original_price": 129.0,
+      "current_min_price": 59.0,
+      "current_max_price": 59.0,
+      "discount_percent": 54.3,
+      "sale_begin": "",
+      "sale_end": "",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073958",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000073958/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000069629",
+      "item_code": "485454",
+      "name": "宽松撞色T恤/短袖",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年夏季",
+      "sale_type_keys": [
+        "concessional_rate"
+      ],
+      "sale_types": [
+        "超值精选"
+      ],
+      "original_price": 129.0,
+      "current_min_price": 59.0,
+      "current_max_price": 59.0,
+      "discount_percent": 54.3,
+      "sale_begin": "2026-07-03 08:00",
+      "sale_end": "2026-07-09 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000069629",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000069629/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000065552",
@@ -2588,33 +2422,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075900",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075900/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075323",
-      "item_code": "482497",
-      "name": "箱型衬衫/短袖",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年夏季",
-      "sale_type_keys": [
-        "concessional_rate"
-      ],
-      "sale_types": [
-        "超值精选"
-      ],
-      "original_price": 199.0,
-      "current_min_price": 99.0,
-      "current_max_price": 99.0,
-      "discount_percent": 50.3,
-      "sale_begin": "",
-      "sale_end": "",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075323",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075323/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000075337",
@@ -3423,33 +3230,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073435",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000073435/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000073513",
-      "item_code": "491000",
-      "name": "UT Jason Polan卫衣/长袖",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年秋季",
-      "sale_type_keys": [
-        "concessional_rate"
-      ],
-      "sale_types": [
-        "超值精选"
-      ],
-      "original_price": 199.0,
-      "current_min_price": 99.0,
-      "current_max_price": 99.0,
-      "discount_percent": 50.3,
-      "sale_begin": "",
-      "sale_end": "",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073513",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000073513/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000075919",
@@ -4307,6 +4087,33 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000073855/main/first/561/1.jpg"
     },
     {
+      "product_code": "u0000000078962",
+      "item_code": "477157",
+      "name": "素色袜/袜子",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年春季",
+      "sale_type_keys": [
+        "concessional_rate"
+      ],
+      "sale_types": [
+        "超值精选"
+      ],
+      "original_price": 20.0,
+      "current_min_price": 10.0,
+      "current_max_price": 10.0,
+      "discount_percent": 50.0,
+      "sale_begin": "",
+      "sale_end": "",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078962",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000078962/main/first/561/1.jpg"
+    },
+    {
       "product_code": "u0000000078958",
       "item_code": "479509",
       "name": "素色袜/袜子",
@@ -4711,6 +4518,33 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000069615/main/first/561/1.jpg"
     },
     {
+      "product_code": "u0000000074501",
+      "item_code": "486822",
+      "name": "法兰绒舒适九分裤",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年秋季",
+      "sale_type_keys": [
+        "concessional_rate"
+      ],
+      "sale_types": [
+        "超值精选"
+      ],
+      "original_price": 149.0,
+      "current_min_price": 79.0,
+      "current_max_price": 79.0,
+      "discount_percent": 47.0,
+      "sale_begin": "2026-10-23 08:00",
+      "sale_end": "2026-10-29 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074501",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074501/main/first/561/1.jpg"
+    },
+    {
       "product_code": "u0000000074552",
       "item_code": "488219",
       "name": "法兰绒舒适九分裤",
@@ -4815,6 +4649,32 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000065876",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000065876/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000066473",
+      "item_code": "479376",
+      "name": "保暖休闲长裤/休闲裤裤子加长款",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2025年冬季",
+      "sale_type_keys": [
+        "concessional_rate"
+      ],
+      "sale_types": [
+        "超值精选"
+      ],
+      "original_price": 349.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 43.0,
+      "sale_begin": "2026-11-06 00:00",
+      "sale_end": "2026-11-12 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000066473",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000066473/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000078610",
@@ -5028,60 +4888,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077856",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077856/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000078625",
-      "item_code": "478543",
-      "name": "羊绒圆领针织衫/长袖毛衣毛衫舒适",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2025年冬季",
-      "sale_type_keys": [
-        "concessional_rate"
-      ],
-      "sale_types": [
-        "超值精选"
-      ],
-      "original_price": 699.0,
-      "current_min_price": 399.0,
-      "current_max_price": 399.0,
-      "discount_percent": 42.9,
-      "sale_begin": "",
-      "sale_end": "",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078625",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000078625/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000077865",
-      "item_code": "478543",
-      "name": "羊绒圆领针织衫/长袖毛衣毛衫",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2025年冬季",
-      "sale_type_keys": [
-        "concessional_rate"
-      ],
-      "sale_types": [
-        "超值精选"
-      ],
-      "original_price": 699.0,
-      "current_min_price": 399.0,
-      "current_max_price": 399.0,
-      "discount_percent": 42.9,
-      "sale_begin": "",
-      "sale_end": "",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077865",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077865/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000069334",
@@ -5379,33 +5185,6 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000076159/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000070964",
-      "item_code": "484766",
-      "name": "UT NY POP ART印花T恤/短袖T恤",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年夏季",
-      "sale_type_keys": [
-        "concessional_rate"
-      ],
-      "sale_types": [
-        "超值精选"
-      ],
-      "original_price": 99.0,
-      "current_min_price": 59.0,
-      "current_max_price": 59.0,
-      "discount_percent": 40.4,
-      "sale_begin": "2026-07-30 08:00",
-      "sale_end": "2026-08-06 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000070964",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000070964/main/first/561/1.jpg"
-    },
-    {
       "product_code": "u0000000070418",
       "item_code": "484778",
       "name": "漫画UT集英社创立100周年UT短袖T恤全职猎人",
@@ -5431,6 +5210,33 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000070418",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000070418/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000070421",
+      "item_code": "484779",
+      "name": "漫画UT集英社创立100周年UT短袖T恤全职猎人",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年夏季",
+      "sale_type_keys": [
+        "concessional_rate"
+      ],
+      "sale_types": [
+        "超值精选"
+      ],
+      "original_price": 99.0,
+      "current_min_price": 59.0,
+      "current_max_price": 59.0,
+      "discount_percent": 40.4,
+      "sale_begin": "2026-07-17 08:00",
+      "sale_end": "2026-07-23 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000070421",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000070421/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000067135",
@@ -5755,33 +5561,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000072764",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000072764/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000071502",
-      "item_code": "489149",
-      "name": "UT Disney x F1®印花T恤/短袖T恤",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年夏季",
-      "sale_type_keys": [
-        "concessional_rate"
-      ],
-      "sale_types": [
-        "超值精选"
-      ],
-      "original_price": 99.0,
-      "current_min_price": 59.0,
-      "current_max_price": 59.0,
-      "discount_percent": 40.4,
-      "sale_begin": "2026-07-03 08:00",
-      "sale_end": "2026-07-09 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000071502",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000071502/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000071522",
@@ -6722,6 +6501,222 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077861/main/first/561/1.jpg"
     },
     {
+      "product_code": "u0000000074907",
+      "item_code": "487517",
+      "name": "立领茄克/摇粒绒内里",
+      "gender": "女装",
+      "sex": "女装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年秋季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 399.0,
+      "current_min_price": 249.0,
+      "current_max_price": 249.0,
+      "discount_percent": 37.6,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2027-01-07 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074907",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074907/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000066074",
+      "item_code": "479611",
+      "name": "长绒摇粒绒拉链茄克/长袖外套夹克",
+      "gender": "女装",
+      "sex": "女装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年冬季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 199.0,
+      "current_min_price": 129.0,
+      "current_max_price": 129.0,
+      "discount_percent": 35.2,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000066074",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000066074/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000065934",
+      "item_code": "479792",
+      "name": "摇粒绒拉链茄克/长袖外套夹克",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年冬季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 199.0,
+      "current_min_price": 129.0,
+      "current_max_price": 129.0,
+      "discount_percent": 35.2,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2027-01-07 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000065934",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000065934/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000077904",
+      "item_code": "479792",
+      "name": "摇粒绒拉链茄克/长袖外套夹克",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年冬季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 199.0,
+      "current_min_price": 129.0,
+      "current_max_price": 129.0,
+      "discount_percent": 35.2,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2027-01-07 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077904",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077904/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000065935",
+      "item_code": "479793",
+      "name": "摇粒绒拉链茄克/长袖外套夹克",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年冬季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 199.0,
+      "current_min_price": 129.0,
+      "current_max_price": 129.0,
+      "discount_percent": 35.2,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2027-01-07 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000065935",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000065935/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000077917",
+      "item_code": "479793",
+      "name": "摇粒绒拉链茄克/长袖外套夹克",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年冬季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 199.0,
+      "current_min_price": 129.0,
+      "current_max_price": 129.0,
+      "discount_percent": 35.2,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2027-01-07 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077917",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077917/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000074505",
+      "item_code": "485340",
+      "name": "souffle yarn舒芙蕾休闲针织开衫",
+      "gender": "女装",
+      "sex": "女装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年冬季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 199.0,
+      "current_min_price": 129.0,
+      "current_max_price": 129.0,
+      "discount_percent": 35.2,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2027-01-07 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074505",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074505/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000058411",
+      "item_code": "475353",
+      "name": "华夫格亨利领套头衫长袖T恤纯色休闲",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年春季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 149.0,
+      "current_min_price": 99.0,
+      "current_max_price": 99.0,
+      "discount_percent": 33.6,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000058411",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000058411/main/first/561/1.jpg"
+    },
+    {
       "product_code": "u0000000066378",
       "item_code": "478279",
       "name": "无缝羽绒连帽外套夹克羽绒服",
@@ -6800,6 +6795,32 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078609",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000078609/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000073842",
+      "item_code": "486171",
+      "name": "PUFFTECH空气棉服茄克",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2026年冬季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 449.0,
+      "current_min_price": 299.0,
+      "current_max_price": 299.0,
+      "discount_percent": 33.4,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2027-01-07 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073842",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000073842/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000075809",
@@ -7225,33 +7246,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074538",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074538/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000076645",
-      "item_code": "488441",
-      "name": "羊毛羊绒混纺围巾",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 299.0,
-      "current_min_price": 199.0,
-      "current_max_price": 199.0,
-      "discount_percent": 33.4,
-      "sale_begin": "2026-12-15 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076645",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000076645/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000073876",
@@ -8846,43 +8840,15 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000076076/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000075242",
-      "item_code": "486760",
-      "name": "羊绒围巾",
-      "gender": "女装",
-      "sex": "女装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 399.0,
-      "current_min_price": 299.0,
-      "current_max_price": 299.0,
-      "discount_percent": 25.1,
-      "sale_begin": "2026-12-15 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075242",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075242/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000062372",
-      "item_code": "478087",
-      "name": "牛津纺条纹衬衫长袖衬衣休闲通勤纯棉",
+      "product_code": "u0000000066132",
+      "item_code": "479525",
+      "name": "HEATTECH ULTRA WARM圆领T恤/长袖保暖衣秋衣",
       "gender": "男装",
-      "sex": "男装/男女同款",
+      "sex": "男装",
       "channels": [
-        "men",
-        "women"
+        "men"
       ],
-      "season": "2025年秋季",
+      "season": "2025年冬季",
       "sale_type_keys": [
         "time_doptimal"
       ],
@@ -8893,11 +8859,37 @@
       "current_min_price": 149.0,
       "current_max_price": 149.0,
       "discount_percent": 25.1,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
       "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000062372",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000062372/main/first/561/1.jpg"
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000066132",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000066132/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000066393",
+      "item_code": "479538",
+      "name": "HEATTECH ULTRA WARM紧身裤/保暖衣秋裤内衣",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2025年冬季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 199.0,
+      "current_min_price": 149.0,
+      "current_max_price": 149.0,
+      "discount_percent": 25.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000066393",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000066393/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000066221",
@@ -8977,60 +8969,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000064725",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000064725/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000067399",
-      "item_code": "482445",
-      "name": "牛津纺衬衫/长袖",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年春季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 199.0,
-      "current_min_price": 149.0,
-      "current_max_price": 149.0,
-      "discount_percent": 25.1,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000067399",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000067399/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000067413",
-      "item_code": "482446",
-      "name": "牛津纺条纹衬衫/长袖",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年春季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 199.0,
-      "current_min_price": 149.0,
-      "current_max_price": 149.0,
-      "discount_percent": 25.1,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000067413",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000067413/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000068117",
@@ -9381,6 +9319,60 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000079184/main/first/561/1.jpg"
     },
     {
+      "product_code": "u0000000074578",
+      "item_code": "486120",
+      "name": "运动长裤",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年秋季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 199.0,
+      "current_min_price": 149.0,
+      "current_max_price": 149.0,
+      "discount_percent": 25.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074578",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074578/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000074588",
+      "item_code": "486121",
+      "name": "运动长裤/加长款",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年秋季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 199.0,
+      "current_min_price": 149.0,
+      "current_max_price": 149.0,
+      "discount_percent": 25.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074588",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074588/main/first/561/1.jpg"
+    },
+    {
       "product_code": "u0000000079159",
       "item_code": "486125",
       "name": "宽松卫衣/长袖",
@@ -9648,14 +9640,13 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074107/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000075225",
-      "item_code": "486755",
-      "name": "羊绒帽子",
-      "gender": "女装",
-      "sex": "女装/男女同款",
+      "product_code": "u0000000075818",
+      "item_code": "486882",
+      "name": "HEATTECH ULTRA WARM圆领T恤/长袖",
+      "gender": "男装",
+      "sex": "男装",
       "channels": [
-        "men",
-        "women"
+        "men"
       ],
       "season": "2026年冬季",
       "sale_type_keys": [
@@ -9668,21 +9659,20 @@
       "current_min_price": 149.0,
       "current_max_price": 149.0,
       "discount_percent": 25.1,
-      "sale_begin": "2026-12-15 08:00",
-      "sale_end": "2026-12-24 23:59",
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
       "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075225",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075225/main/first/561/1.jpg"
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075818",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075818/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000075239",
-      "item_code": "486757",
-      "name": "souffle yarn舒芙蕾围巾",
-      "gender": "女装",
-      "sex": "女装/男女同款",
+      "product_code": "u0000000075678",
+      "item_code": "486900",
+      "name": "HEATTECH ULTRA WARM两翻领T恤/长袖",
+      "gender": "男装",
+      "sex": "男装",
       "channels": [
-        "men",
-        "women"
+        "men"
       ],
       "season": "2026年冬季",
       "sale_type_keys": [
@@ -9695,21 +9685,20 @@
       "current_min_price": 149.0,
       "current_max_price": 149.0,
       "discount_percent": 25.1,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
       "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075239",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075239/main/first/561/1.jpg"
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075678",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075678/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000075246",
-      "item_code": "486764",
-      "name": "羊绒手套",
-      "gender": "女装",
-      "sex": "女装/男女同款",
+      "product_code": "u0000000076296",
+      "item_code": "486937",
+      "name": "HEATTECH ULTRA WARM紧身裤",
+      "gender": "男装",
+      "sex": "男装",
       "channels": [
-        "men",
-        "women"
+        "men"
       ],
       "season": "2026年冬季",
       "sale_type_keys": [
@@ -9722,11 +9711,11 @@
       "current_min_price": 149.0,
       "current_max_price": 149.0,
       "discount_percent": 25.1,
-      "sale_begin": "2026-12-15 08:00",
-      "sale_end": "2026-12-24 23:59",
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
       "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075246",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075246/main/first/561/1.jpg"
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076296",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000076296/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000075653",
@@ -9781,60 +9770,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075100",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075100/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000076643",
-      "item_code": "488440",
-      "name": "羊毛羊绒混纺帽子",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 199.0,
-      "current_min_price": 149.0,
-      "current_max_price": 149.0,
-      "discount_percent": 25.1,
-      "sale_begin": "2026-12-15 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076643",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000076643/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000072918",
-      "item_code": "488739",
-      "name": "针织廓形舒适九分裤",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年秋季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 199.0,
-      "current_min_price": 149.0,
-      "current_max_price": 149.0,
-      "discount_percent": 25.1,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000072918",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000072918/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000074181",
@@ -9997,6 +9932,33 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000078198/main/first/561/1.jpg"
     },
     {
+      "product_code": "u0000000076650",
+      "item_code": "491033",
+      "name": "棉质衬衫/长袖",
+      "gender": "女装",
+      "sex": "女装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2027年春季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 199.0,
+      "current_min_price": 149.0,
+      "current_max_price": 149.0,
+      "discount_percent": 25.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076650",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000076650/main/first/561/1.jpg"
+    },
+    {
       "product_code": "u0000000075667",
       "item_code": "492284",
       "name": "针织舒适九分裤/摇粒绒内里",
@@ -10023,13 +9985,14 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075667/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000077528",
-      "item_code": "492651",
-      "name": "牛津纺条纹衬衫/长袖",
-      "gender": "男装",
-      "sex": "男装",
+      "product_code": "u0000000078403",
+      "item_code": "493065",
+      "name": "棉质条纹衬衫/长袖",
+      "gender": "女装",
+      "sex": "女装/男女同款",
       "channels": [
-        "men"
+        "men",
+        "women"
       ],
       "season": "2027年春季",
       "sale_type_keys": [
@@ -10042,11 +10005,11 @@
       "current_min_price": 149.0,
       "current_max_price": 149.0,
       "discount_percent": 25.1,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
       "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077528",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077528/main/first/561/1.jpg"
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000078403",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000078403/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000076083",
@@ -10181,16 +10144,16 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000065952/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000067400",
-      "item_code": "482293",
-      "name": "AIRism棉混纺圆领T恤/长袖",
+      "product_code": "u0000000063172",
+      "item_code": "479784",
+      "name": "华夫格亨利领套头衫长袖T恤纯色",
       "gender": "男装",
-      "sex": "男装/男女同款",
+      "sex": "男装/男女同款情侣",
       "channels": [
         "men",
         "women"
       ],
-      "season": "2026年春季",
+      "season": "2025年秋季",
       "sale_type_keys": [
         "time_doptimal"
       ],
@@ -10201,18 +10164,18 @@
       "current_min_price": 99.0,
       "current_max_price": 99.0,
       "discount_percent": 23.3,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
       "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000067400",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000067400/main/first/561/1.jpg"
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000063172",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000063172/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000072016",
-      "item_code": "482293",
-      "name": "AIRism棉混纺圆领T恤/长袖",
+      "product_code": "u0000000077900",
+      "item_code": "482766",
+      "name": "华夫格亨利领套头衫长袖T恤纯色",
       "gender": "男装",
-      "sex": "男装/男女同款",
+      "sex": "男装/男女同款情侣",
       "channels": [
         "men",
         "women"
@@ -10228,38 +10191,11 @@
       "current_min_price": 99.0,
       "current_max_price": 99.0,
       "discount_percent": 23.3,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
       "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000072016",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000072016/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000077910",
-      "item_code": "485562",
-      "name": "AIRism棉混纺圆领T恤/长袖",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年春季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 129.0,
-      "current_min_price": 99.0,
-      "current_max_price": 99.0,
-      "discount_percent": 23.3,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077910",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077910/main/first/561/1.jpg"
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077900",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077900/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000075222",
@@ -10287,222 +10223,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075222",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075222/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075201",
-      "item_code": "486202",
-      "name": "HEATTECH羊毛混纺围巾",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 129.0,
-      "current_min_price": 99.0,
-      "current_max_price": 99.0,
-      "discount_percent": 23.3,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075201",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075201/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075221",
-      "item_code": "486203",
-      "name": "HEATTECH羊毛混纺围巾",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 129.0,
-      "current_min_price": 99.0,
-      "current_max_price": 99.0,
-      "discount_percent": 23.3,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075221",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075221/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075244",
-      "item_code": "486205",
-      "name": "HEATTECH防风手套/可触屏",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 129.0,
-      "current_min_price": 99.0,
-      "current_max_price": 99.0,
-      "discount_percent": 23.3,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075244",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075244/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075196",
-      "item_code": "486206",
-      "name": "HEATTECH防风手套/可触屏",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 129.0,
-      "current_min_price": 99.0,
-      "current_max_price": 99.0,
-      "discount_percent": 23.3,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075196",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075196/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075247",
-      "item_code": "486207",
-      "name": "HEATTECH弹力手套/可触屏",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 129.0,
-      "current_min_price": 99.0,
-      "current_max_price": 99.0,
-      "discount_percent": 23.3,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075247",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075247/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000069952",
-      "item_code": "487505",
-      "name": "AIRism棉混纺圆领条纹T恤/长袖",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年春季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 129.0,
-      "current_min_price": 99.0,
-      "current_max_price": 99.0,
-      "discount_percent": 23.3,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000069952",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000069952/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075217",
-      "item_code": "488048",
-      "name": "HEATTECH防风手套/可触屏",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 129.0,
-      "current_min_price": 99.0,
-      "current_max_price": 99.0,
-      "discount_percent": 23.3,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075217",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075217/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075219",
-      "item_code": "489162",
-      "name": "souffle yarn舒芙蕾三角围巾",
-      "gender": "女装",
-      "sex": "女装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 129.0,
-      "current_min_price": 99.0,
-      "current_max_price": 99.0,
-      "discount_percent": 23.3,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075219",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075219/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000076523",
@@ -10821,33 +10541,6 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074896/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000075250",
-      "item_code": "486191",
-      "name": "HEATTECH针织帽子",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 99.0,
-      "current_min_price": 79.0,
-      "current_max_price": 79.0,
-      "discount_percent": 20.2,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075250",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075250/main/first/561/1.jpg"
-    },
-    {
       "product_code": "u0000000074457",
       "item_code": "486458",
       "name": "挎包",
@@ -10873,60 +10566,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074457",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074457/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075203",
-      "item_code": "486756",
-      "name": "HEATTECH纽花针织帽子",
-      "gender": "女装",
-      "sex": "女装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 99.0,
-      "current_min_price": 79.0,
-      "current_max_price": 79.0,
-      "discount_percent": 20.2,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075203",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075203/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075651",
-      "item_code": "486763",
-      "name": "souffle yarn舒芙蕾针织袖套",
-      "gender": "女装",
-      "sex": "女装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 99.0,
-      "current_min_price": 79.0,
-      "current_max_price": 79.0,
-      "discount_percent": 20.2,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075651",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075651/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000073356",
@@ -11032,6 +10671,141 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075426",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075426/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000067094",
+      "item_code": "475344",
+      "name": "针织廓形长裤/休闲裤弯刀镰刀裤子",
+      "gender": "女装",
+      "sex": "女装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年春季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000067094",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000067094/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000059103",
+      "item_code": "477345",
+      "name": "针织廓形长裤/休闲裤弯刀镰刀裤子加长款",
+      "gender": "女装",
+      "sex": "女装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年春季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000059103",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000059103/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000065582",
+      "item_code": "479616",
+      "name": "仿羊羔绒摇粒绒休闲开衫/长袖",
+      "gender": "女装",
+      "sex": "女装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年冬季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2027-01-07 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000065582",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000065582/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000064773",
+      "item_code": "483722",
+      "name": "针织廓形长裤/休闲裤弯刀镰刀裤子",
+      "gender": "女装",
+      "sex": "女装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年秋季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000064773",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000064773/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000076056",
+      "item_code": "483723",
+      "name": "针织廓形长裤/休闲裤弯刀镰刀裤子加长款",
+      "gender": "女装",
+      "sex": "女装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2025年秋季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076056",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000076056/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000075237",
@@ -11140,31 +10914,31 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075226/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000076663",
-      "item_code": "486087",
-      "name": "柔软绵羊毛费尔岛风圆领针织衫/长袖",
+      "product_code": "u0000000074596",
+      "item_code": "486119",
+      "name": "连帽拉链运动开衫/长袖",
       "gender": "男装",
       "sex": "男装/男女同款",
       "channels": [
         "men",
         "women"
       ],
-      "season": "2026年冬季",
+      "season": "2026年秋季",
       "sale_type_keys": [
-        "concessional_rate"
+        "time_doptimal"
       ],
       "sale_types": [
-        "超值精选"
+        "限时特优"
       ],
       "original_price": 249.0,
       "current_min_price": 199.0,
       "current_max_price": 199.0,
       "discount_percent": 20.1,
-      "sale_begin": "",
-      "sale_end": "",
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
       "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076663",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000076663/main/first/561/1.jpg"
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074596",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074596/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000079179",
@@ -11247,33 +11021,6 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075245/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000074542",
-      "item_code": "487005",
-      "name": "柔滑棉质拉链针织开衫",
-      "gender": "女装",
-      "sex": "女装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年秋季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 249.0,
-      "current_min_price": 199.0,
-      "current_max_price": 199.0,
-      "discount_percent": 20.1,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074542",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074542/main/first/561/1.jpg"
-    },
-    {
       "product_code": "u0000000075831",
       "item_code": "487214",
       "name": "廓形无褶长裤",
@@ -11325,6 +11072,32 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076520",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000076520/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000074500",
+      "item_code": "487942",
+      "name": "souffle yarn舒芙蕾针织开衫/长袖",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2026年冬季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2027-01-07 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074500",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074500/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000076661",
@@ -11434,16 +11207,16 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075197/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000074508",
-      "item_code": "490692",
-      "name": "可机洗3D圆领针织衫/长袖",
-      "gender": "男装",
-      "sex": "男装/男女同款",
+      "product_code": "u0000000079361",
+      "item_code": "491531",
+      "name": "针织廓形长裤/休闲裤弯刀镰刀裤子",
+      "gender": "女装",
+      "sex": "女装/男女同款",
       "channels": [
         "men",
         "women"
       ],
-      "season": "2026年秋季",
+      "season": "2027年春季",
       "sale_type_keys": [
         "time_doptimal"
       ],
@@ -11454,11 +11227,272 @@
       "current_min_price": 199.0,
       "current_max_price": 199.0,
       "discount_percent": 20.1,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
       "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074508",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074508/main/first/561/1.jpg"
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000079361",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000079361/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000079097",
+      "item_code": "491532",
+      "name": "针织廓形长裤/休闲裤弯刀镰刀裤子加长款",
+      "gender": "女装",
+      "sex": "女装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2027年春季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000079097",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000079097/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000077241",
+      "item_code": "492352",
+      "name": "SUPIMA COTTON易打理衬衫/长袖",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2027年夏季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077241",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077241/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000077213",
+      "item_code": "493575",
+      "name": "SUPIMA COTTON易打理条纹衬衫/长袖",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2027年夏季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077213",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077213/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000077212",
+      "item_code": "493576",
+      "name": "SUPIMA COTTON易打理条纹衬衫/长袖",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2027年夏季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077212",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077212/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000077230",
+      "item_code": "493578",
+      "name": "SUPIMA COTTON易打理格子衬衫/长袖",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2027年夏季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077230",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077230/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000077227",
+      "item_code": "493579",
+      "name": "SUPIMA COTTON易打理格子衬衫/长袖",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2027年夏季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077227",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077227/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000077202",
+      "item_code": "493580",
+      "name": "SUPIMA COTTON易打理格子衬衫/长袖",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2027年夏季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077202",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077202/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000077224",
+      "item_code": "493581",
+      "name": "SUPIMA COTTON易打理格子衬衫/长袖",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2027年夏季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077224",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077224/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000077200",
+      "item_code": "494508",
+      "name": "SUPIMA COTTON易打理格子衬衫/长袖",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2027年夏季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077200",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077200/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000077220",
+      "item_code": "494509",
+      "name": "SUPIMA COTTON易打理格子衬衫/长袖",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2027年夏季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 249.0,
+      "current_min_price": 199.0,
+      "current_max_price": 199.0,
+      "discount_percent": 20.1,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000077220",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000077220/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000075802",
@@ -11486,6 +11520,140 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075802",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075802/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000068876",
+      "item_code": "482868",
+      "name": "宽松廓形牛仔裤/水洗产品牛仔弯刀裤",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年春季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 299.0,
+      "current_min_price": 249.0,
+      "current_max_price": 249.0,
+      "discount_percent": 16.7,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000068876",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000068876/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000069762",
+      "item_code": "484875",
+      "name": "廓形长裤",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年夏季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 299.0,
+      "current_min_price": 249.0,
+      "current_max_price": 249.0,
+      "discount_percent": 16.7,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000069762",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000069762/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000074719",
+      "item_code": "485630",
+      "name": "宽松廓形牛仔裤/水洗产品加长款",
+      "gender": "男装",
+      "sex": "男装",
+      "channels": [
+        "men"
+      ],
+      "season": "2026年秋季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 299.0,
+      "current_min_price": 249.0,
+      "current_max_price": 249.0,
+      "discount_percent": 16.7,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074719",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074719/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000074897",
+      "item_code": "486116",
+      "name": "防风摇粒绒拉链连帽外套/长袖",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年冬季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 299.0,
+      "current_min_price": 249.0,
+      "current_max_price": 249.0,
+      "discount_percent": 16.7,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074897",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074897/main/first/561/1.jpg"
+    },
+    {
+      "product_code": "u0000000073857",
+      "item_code": "487252",
+      "name": "弹力休闲长裤",
+      "gender": "男装",
+      "sex": "男装/男女同款",
+      "channels": [
+        "men",
+        "women"
+      ],
+      "season": "2026年秋季",
+      "sale_type_keys": [
+        "time_doptimal"
+      ],
+      "sale_types": [
+        "限时特优"
+      ],
+      "original_price": 299.0,
+      "current_min_price": 249.0,
+      "current_max_price": 249.0,
+      "discount_percent": 16.7,
+      "sale_begin": "2026-12-25 08:00",
+      "sale_end": "2026-12-30 23:59",
+      "in_stock": true,
+      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073857",
+      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000073857/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000075645",
@@ -11538,219 +11706,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075659",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075659/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000074108",
-      "item_code": "488743",
-      "name": "廓形长裤/牛仔风",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年秋季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 299.0,
-      "current_min_price": 249.0,
-      "current_max_price": 249.0,
-      "discount_percent": 16.7,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074108",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074108/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000074086",
-      "item_code": "489557",
-      "name": "廓形长裤/牛仔风/加长款",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年秋季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 299.0,
-      "current_min_price": 249.0,
-      "current_max_price": 249.0,
-      "discount_percent": 16.7,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074086",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074086/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000074085",
-      "item_code": "489565",
-      "name": "廓形牛仔裤/水洗产品",
-      "gender": "男装",
-      "sex": "男装",
-      "channels": [
-        "men"
-      ],
-      "season": "2026年秋季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 299.0,
-      "current_min_price": 249.0,
-      "current_max_price": 249.0,
-      "discount_percent": 16.7,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074085",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074085/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000074101",
-      "item_code": "489566",
-      "name": "廓形牛仔裤/水洗产品加长款",
-      "gender": "男装",
-      "sex": "男装",
-      "channels": [
-        "men"
-      ],
-      "season": "2026年秋季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 299.0,
-      "current_min_price": 249.0,
-      "current_max_price": 249.0,
-      "discount_percent": 16.7,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074101",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074101/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000074081",
-      "item_code": "491977",
-      "name": "罗纹拉链针织开衫",
-      "gender": "女装",
-      "sex": "女装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年秋季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 299.0,
-      "current_min_price": 249.0,
-      "current_max_price": 249.0,
-      "discount_percent": 16.7,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000074081",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000074081/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000056903",
-      "item_code": "469404",
-      "name": "羊绒圆领针织衫/长袖毛衣毛衫舒适",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2024年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 699.0,
-      "current_min_price": 599.0,
-      "current_max_price": 599.0,
-      "discount_percent": 14.3,
-      "sale_begin": "2026-12-15 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000056903",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000056903/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000066272",
-      "item_code": "478543",
-      "name": "羊绒圆领针织衫/长袖毛衣毛衫",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2025年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 699.0,
-      "current_min_price": 599.0,
-      "current_max_price": 599.0,
-      "discount_percent": 14.3,
-      "sale_begin": "2026-12-15 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000066272",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000066272/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075218",
-      "item_code": "486076",
-      "name": "羊绒两翻领针织衫/长袖",
-      "gender": "男装",
-      "sex": "男装",
-      "channels": [
-        "men"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 699.0,
-      "current_min_price": 599.0,
-      "current_max_price": 599.0,
-      "discount_percent": 14.3,
-      "sale_begin": "2026-12-15 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075218",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075218/main/first/561/1.jpg"
     },
     {
       "product_code": "u0000000073835",
@@ -11806,113 +11761,6 @@
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000076224/main/first/561/1.jpg"
     },
     {
-      "product_code": "u0000000058411",
-      "item_code": "475353",
-      "name": "华夫格亨利领套头衫长袖T恤纯色休闲",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2025年春季",
-      "sale_type_keys": [
-        "concessional_rate"
-      ],
-      "sale_types": [
-        "超值精选"
-      ],
-      "original_price": 149.0,
-      "current_min_price": 129.0,
-      "current_max_price": 129.0,
-      "discount_percent": 13.4,
-      "sale_begin": "2026-12-04 08:00",
-      "sale_end": "2026-12-10 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000058411",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000058411/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075232",
-      "item_code": "489405",
-      "name": "souffle yarn舒芙蕾针织围巾",
-      "gender": "女装",
-      "sex": "女装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 149.0,
-      "current_min_price": 129.0,
-      "current_max_price": 129.0,
-      "discount_percent": 13.4,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075232",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075232/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075224",
-      "item_code": "486077",
-      "name": "羊绒半拉链针织衫/长袖",
-      "gender": "男装",
-      "sex": "男装",
-      "channels": [
-        "men"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 799.0,
-      "current_min_price": 699.0,
-      "current_max_price": 699.0,
-      "discount_percent": 12.5,
-      "sale_begin": "2026-12-15 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075224",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075224/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000075737",
-      "item_code": "486175",
-      "name": "高性能复合连帽外套",
-      "gender": "男装",
-      "sex": "男装/男女同款",
-      "channels": [
-        "men",
-        "women"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "time_doptimal"
-      ],
-      "sale_types": [
-        "限时特优"
-      ],
-      "original_price": 799.0,
-      "current_min_price": 699.0,
-      "current_max_price": 699.0,
-      "discount_percent": 12.5,
-      "sale_begin": "2026-12-18 08:00",
-      "sale_end": "2026-12-24 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000075737",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000075737/main/first/561/1.jpg"
-    },
-    {
       "product_code": "u0000000076241",
       "item_code": "487842",
       "name": "连帽大衣",
@@ -11938,32 +11786,6 @@
       "in_stock": true,
       "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000076241",
       "image_url": "https://www.uniqlo.cn/hmall/test/u0000000076241/main/first/561/1.jpg"
-    },
-    {
-      "product_code": "u0000000073842",
-      "item_code": "486171",
-      "name": "PUFFTECH空气棉服茄克",
-      "gender": "男装",
-      "sex": "男装",
-      "channels": [
-        "men"
-      ],
-      "season": "2026年冬季",
-      "sale_type_keys": [
-        "concessional_rate"
-      ],
-      "sale_types": [
-        "超值精选"
-      ],
-      "original_price": 449.0,
-      "current_min_price": 399.0,
-      "current_max_price": 399.0,
-      "discount_percent": 11.1,
-      "sale_begin": "2026-12-11 08:00",
-      "sale_end": "2026-12-17 23:59",
-      "in_stock": true,
-      "url": "https://www.uniqlo.cn/product-detail.html?productCode=u0000000073842",
-      "image_url": "https://www.uniqlo.cn/hmall/test/u0000000073842/main/first/561/1.jpg"
     }
   ]
 }
